@@ -1,18 +1,13 @@
 package com.example.eshop;
 
-import static org.junit.jupiter.api.Assertions.assertTrue;
-
 import org.junit.jupiter.api.Test;
 
 /**
  * Unit test for simple App.
  */
-public class AppTest {
-    /**
-     * Test
-     */
+class AppTest {
     @Test
-    public void shouldAnswerWithTrue() {
-        assertTrue(true);
+    void testDemo_Success_RasplickaTest() {
+        App.main(new String[0]);
     }
 }
